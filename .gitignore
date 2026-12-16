@@ -1,0 +1,12 @@
+# Ignore heavy raw APSIM intermediate simulation files and local caches
+data/sims/*.db
+data/sims/*.db-shm
+data/sims/*.db-wal
+data/sims/*.apsimx
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+inspect_template.py
+find_cultivars.py
